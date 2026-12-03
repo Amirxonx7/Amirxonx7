@@ -1,0 +1,20 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="110" rx="14" fill="#0D1117"/>
+  <path d="M0 45 C 260 10, 420 80, 680 45 C 920 12, 1060 72, 1200 38 L 1200 110 L 0 110 Z" fill="url(#waveGrad)"/>
+  <path d="M0 45 C 260 10, 420 80, 680 45 C 920 12, 1060 72, 1200 38" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+  <text x="600" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#CBD5E1">
+    Building secure, data-driven software from scratch · Toshkent, O'zbekiston
+  </text>
+</svg>
